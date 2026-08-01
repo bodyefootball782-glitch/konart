@@ -1533,3 +1533,23 @@ transform:translateY(0);
 }
 
 }
+.admin-btn{
+position:fixed;
+top:20px;
+right:20px;
+z-index:99999;
+padding:10px 22px;
+background:#1678ff;
+color:#fff;
+text-decoration:none;
+border-radius:10px;
+font-weight:600;
+transition:.3s;
+box-shadow:0 0 15px rgba(22,120,255,.4);
+}
+
+.admin-btn:hover{
+background:#0f5fd4;
+transform:translateY(-2px);
+box-shadow:0 0 25px rgba(22,120,255,.6);
+}
