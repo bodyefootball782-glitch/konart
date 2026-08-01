@@ -1,0 +1,735 @@
+/* ===================================
+   KONART ADMIN PANEL
+=================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:"Poppins",sans-serif;
+    background:#0f0f12;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+/* ===========================
+   LOGIN
+=========================== */
+
+#loginPage{
+    width:100%;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#111,#1a1a1a,#0d0d0d);
+}
+
+.login-box{
+
+    width:420px;
+
+    max-width:92%;
+
+    background:rgba(255,255,255,.05);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:22px;
+
+    padding:35px;
+
+    text-align:center;
+
+    box-shadow:0 0 40px rgba(245,211,122,.12);
+
+}
+
+.login-box h1{
+
+    font-family:"Cinzel",serif;
+
+    color:#f5d37a;
+
+    font-size:42px;
+
+    letter-spacing:5px;
+
+}
+
+.login-box p{
+
+    margin:12px 0 30px;
+
+    color:#bbb;
+
+}
+
+.login-box input{
+
+    width:100%;
+
+    padding:15px;
+
+    background:#1c1c1c;
+
+    color:#fff;
+
+    border:none;
+
+    border-radius:12px;
+
+    margin-bottom:18px;
+
+    outline:none;
+
+}
+
+.login-box button{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:#f5d37a;
+
+    color:#111;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+}
+
+.login-box button:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 0 25px rgba(245,211,122,.45);
+
+}
+
+/* ===========================
+   DASHBOARD
+=========================== */
+
+#dashboard{
+
+    display:flex;
+
+    width:100%;
+
+    min-height:100vh;
+
+}
+
+/* ===========================
+   SIDEBAR
+=========================== */
+
+.sidebar{
+
+    width:270px;
+
+    background:#111;
+
+    padding:30px 20px;
+
+    position:fixed;
+
+    left:0;
+
+    top:0;
+
+    bottom:0;
+
+    overflow:auto;
+
+    border-right:1px solid rgba(255,255,255,.05);
+
+}
+
+.sidebar h2{
+
+    font-family:"Cinzel",serif;
+
+    color:#f5d37a;
+
+    text-align:center;
+
+    margin-bottom:35px;
+
+    letter-spacing:3px;
+
+}
+
+.sidebar button{
+
+    width:100%;
+
+    padding:15px;
+
+    margin-bottom:12px;
+
+    background:#1a1a1a;
+
+    color:#fff;
+
+    border:none;
+
+    border-radius:14px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    text-align:left;
+
+    font-size:15px;
+
+}
+
+.sidebar button:hover{
+
+    background:#f5d37a;
+
+    color:#111;
+
+    transform:translateX(6px);
+
+}
+
+/* ===========================
+   CONTENT
+=========================== */
+
+.content{
+
+    margin-left:270px;
+
+    width:calc(100% - 270px);
+
+    padding:35px;
+
+}
+
+.content h1{
+
+    margin-bottom:25px;
+
+    color:#f5d37a;
+
+    font-family:"Cinzel",serif;
+
+}
+
+/* ===========================
+   DASHBOARD CARDS
+=========================== */
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+    gap:20px;
+
+}
+
+.card{
+
+    background:rgba(255,255,255,.05);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:18px;
+
+    padding:30px;
+
+    text-align:center;
+
+    transition:.35s;
+
+    border:1px solid rgba(255,255,255,.05);
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 0 35px rgba(245,211,122,.2);
+
+}
+
+.card h2{
+
+    font-size:40px;
+
+    color:#f5d37a;
+
+    margin-bottom:10px;
+
+}
+
+.card p{
+
+    color:#ccc;
+
+}
+/* ===========================
+   GALLERY
+=========================== */
+
+.upload-box{
+
+    background:rgba(255,255,255,.05);
+
+    backdrop-filter:blur(15px);
+
+    border:2px dashed rgba(245,211,122,.35);
+
+    border-radius:20px;
+
+    padding:30px;
+
+    text-align:center;
+
+    margin-bottom:30px;
+
+}
+
+.upload-box h3{
+
+    color:#f5d37a;
+
+    margin-bottom:15px;
+
+}
+
+.upload-box input{
+
+    width:100%;
+
+    padding:15px;
+
+    background:#1b1b1b;
+
+    color:white;
+
+    border:none;
+
+    border-radius:12px;
+
+    margin:15px 0;
+
+}
+
+.upload-box button{
+
+    padding:15px 30px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#f5d37a;
+
+    color:#111;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.upload-box button:hover{
+
+    transform:scale(1.05);
+
+    box-shadow:0 0 25px rgba(245,211,122,.4);
+
+}
+
+.gallery-admin-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fill,minmax(180px,1fr));
+
+    gap:20px;
+
+}
+
+.gallery-admin-grid img{
+
+    width:100%;
+
+    aspect-ratio:1/1;
+
+    object-fit:cover;
+
+    border-radius:15px;
+
+    transition:.3s;
+
+}
+
+.gallery-admin-grid img:hover{
+
+    transform:scale(1.05);
+
+}
+
+/* ===========================
+   PRODUCTS
+=========================== */
+
+.product-form{
+
+    display:grid;
+
+    gap:15px;
+
+    margin-bottom:35px;
+
+}
+
+.product-form input,
+.product-form textarea{
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#1b1b1b;
+
+    color:white;
+
+}
+
+.product-form textarea{
+
+    min-height:120px;
+
+    resize:vertical;
+
+}
+
+.product-form button{
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#f5d37a;
+
+    color:#111;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+}
+
+.products-admin{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+
+    gap:20px;
+
+}
+
+/* ===========================
+   ORDERS
+=========================== */
+
+#ordersContainer{
+
+    display:grid;
+
+    gap:20px;
+
+}
+
+.order-card{
+
+    background:#1a1a1a;
+
+    padding:20px;
+
+    border-radius:15px;
+
+    border-left:4px solid #f5d37a;
+
+}
+
+/* ===========================
+   LINKS
+=========================== */
+
+#linksSection input{
+
+    width:100%;
+
+    padding:15px;
+
+    margin-bottom:15px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#1b1b1b;
+
+    color:white;
+
+}
+
+#linksSection button{
+
+    padding:15px 25px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#f5d37a;
+
+    color:#111;
+
+    cursor:pointer;
+
+}
+
+/* ===========================
+   SETTINGS
+=========================== */
+
+#settingsSection input{
+
+    width:100%;
+
+    padding:15px;
+
+    margin-bottom:15px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#1b1b1b;
+
+    color:white;
+
+}
+
+#settingsSection button{
+
+    padding:15px 25px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#f5d37a;
+
+    color:#111;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+}
+
+/* ===========================
+   TOAST
+=========================== */
+
+.toast{
+
+    position:fixed;
+
+    right:20px;
+
+    bottom:20px;
+
+    background:#111;
+
+    color:white;
+
+    padding:15px 25px;
+
+    border-radius:12px;
+
+    border-left:4px solid #f5d37a;
+
+    box-shadow:0 0 20px rgba(0,0,0,.4);
+
+    animation:fadeIn .3s;
+
+    z-index:999999;
+
+}
+
+@keyframes fadeIn{
+
+from{
+
+opacity:0;
+
+transform:translateY(20px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media(max-width:900px){
+
+.sidebar{
+
+    width:80px;
+
+    padding:20px 10px;
+
+}
+
+.sidebar h2{
+
+    font-size:18px;
+
+}
+
+.sidebar button{
+
+    text-align:center;
+
+    font-size:13px;
+
+    padding:12px;
+
+}
+
+.content{
+
+    margin-left:80px;
+
+    width:calc(100% - 80px);
+
+    padding:20px;
+
+}
+
+.cards{
+
+    grid-template-columns:1fr;
+
+}
+
+.gallery-admin-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.products-admin{
+
+    grid-template-columns:1fr;
+
+}
+
+}
+
+@media(max-width:600px){
+
+.sidebar{
+
+    position:fixed;
+
+    bottom:0;
+
+    top:auto;
+
+    left:0;
+
+    width:100%;
+
+    height:75px;
+
+    display:flex;
+
+    justify-content:space-around;
+
+    align-items:center;
+
+    border-right:none;
+
+    border-top:1px solid rgba(255,255,255,.08);
+
+    z-index:9999;
+
+}
+
+.sidebar h2{
+
+    display:none;
+
+}
+
+.sidebar button{
+
+    margin:0;
+
+    width:auto;
+
+    background:none;
+
+    font-size:12px;
+
+}
+
+.content{
+
+    margin-left:0;
+
+    width:100%;
+
+    padding:20px;
+
+    padding-bottom:110px;
+
+}
+
+}

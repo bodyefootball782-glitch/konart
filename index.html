@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width,initial-scale=1.0">
+
+<title>KONART</title>
+
+<meta name="theme-color"
+content="#0b0f18">
+
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+<link rel="stylesheet"
+href="style.css">
+
+</head>
+
+<body>
+
+<!-- LOADER -->
+
+<div id="loader">
+
+<div class="loader-logo">
+
+KONART
+
+</div>
+
+</div>
+
+<!-- BACKGROUND MUSIC -->
+
+<audio
+id="bgMusic"
+loop>
+
+</audio>
+
+<!-- SETTINGS BUTTON -->
+
+<button
+id="musicButton"
+onclick="toggleSettings()">
+
+⚙
+
+</button>
+
+<!-- SETTINGS MENU -->
+
+<div
+id="settingsMenu">
+
+<button
+onclick="toggleMusic()">
+
+🎵 Music
+
+</button>
+
+<button
+onclick="changeLanguage()">
+
+🌍 Language
+
+</button>
+
+<label>
+
+Volume
+
+</label>
+
+<input
+
+type="range"
+
+id="volumeSlider"
+
+min="0"
+
+max="100"
+
+value="50">
+
+</div>
+
+<!-- HEADER -->
+
+<header>
+
+<div
+class="logo"
+
+id="websiteName">
+
+KONART
+
+</div>
+
+<nav>
+
+<a href="#gallery"
+
+data-en="Gallery"
+
+data-ar="المعرض">
+
+Gallery
+
+</a>
+
+<a href="#store"
+
+data-en="Store"
+
+data-ar="المتجر">
+
+Store
+
+</a>
+
+<a href="#contact"
+
+data-en="Contact"
+
+data-ar="تواصل">
+
+Contact
+
+</a>
+
+</nav>
+
+</header>
+
+<!-- HERO -->
+
+<section
+class="hero">
+
+<h1
+id="heroTitle">
+
+Luxury Handmade Arts
+
+</h1>
+
+<p
+id="heroText">
+
+Discover unique handmade creations crafted with passion.
+
+</p>
+
+<a
+href="#store"
+class="hero-btn">
+
+Explore Store
+
+</a>
+
+</section>
+<!-- ===========================
+GALLERY
+=========================== -->
+
+<section id="gallery">
+
+<div class="section-title">
+
+<h2
+data-en="Gallery"
+data-ar="المعرض">
+
+Gallery
+
+</h2>
+
+<p
+id="galleryCounter">
+
+0 / 20
+
+</p>
+
+</div>
+
+<div
+id="galleryGrid"
+class="gallery-grid">
+
+</div>
+
+</section>
+
+<!-- LIGHTBOX -->
+
+<div
+id="lightbox"
+class="lightbox"
+onclick="closeLightbox()">
+
+<img
+id="lightboxImage"
+src="">
+
+</div>
+
+<!-- ===========================
+STORE
+=========================== -->
+
+<section id="store">
+
+<div class="section-title">
+
+<h2
+data-en="Store"
+data-ar="المتجر">
+
+Store
+
+</h2>
+
+</div>
+
+<div
+id="productsGrid"
+class="products-grid">
+
+</div>
+
+</section>
+
+<!-- ===========================
+ORDER POPUP
+=========================== -->
+
+<div
+id="orderPopup"
+class="popup">
+
+<div class="popup-content">
+
+<h2
+id="orderProduct">
+
+Product
+
+</h2>
+
+<input
+
+type="text"
+
+id="customerName"
+
+placeholder="Your Name">
+
+<input
+
+type="text"
+
+id="customerDiscord"
+
+placeholder="Discord Username">
+
+<input
+
+type="text"
+
+id="customerPhone"
+
+placeholder="Phone Number">
+
+<textarea
+
+id="customerNotes"
+
+placeholder="Notes"></textarea>
+
+<div class="popup-buttons">
+
+<button
+onclick="sendOrder()">
+
+Submit Order
+
+</button>
+
+<button
+onclick="closeOrder()">
+
+Cancel
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+<!-- ===========================
+CONTACT
+=========================== -->
+
+<section id="contact">
+
+<h2
+data-en="Contact"
+data-ar="تواصل معنا">
+
+Contact
+
+</h2>
+
+<div class="social-links">
+
+<a
+id="facebook"
+href="#"
+target="_blank">
+
+Facebook
+
+</a>
+
+<a
+id="instagram"
+href="#"
+target="_blank">
+
+Instagram
+
+</a>
+
+<a
+id="tiktok"
+href="#"
+target="_blank">
+
+TikTok
+
+</a>
+
+<a
+id="whatsapp"
+href="#"
+target="_blank">
+
+WhatsApp
+
+</a>
+
+<a
+id="donation"
+href="#"
+target="_blank">
+
+Donation
+
+</a>
+
+</div>
+
+</section>
+
+<!-- ===========================
+FOOTER
+=========================== -->
+
+<footer>
+
+<p>
+
+© 2026 KONART
+
+</p>
+
+</footer>
+
+<script type="module" src="script.js"></script>
+
+</body>
+
+</html>

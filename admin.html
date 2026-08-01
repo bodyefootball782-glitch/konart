@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width,initial-scale=1.0">
+
+<title>KONART | Admin Panel</title>
+
+<link rel="stylesheet" href="admin.css">
+
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap"
+rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- LOGIN -->
+
+<div id="loginPage">
+
+<div class="login-box">
+
+<h1>KONART</h1>
+
+<p>Admin Panel</p>
+
+<input
+type="password"
+id="adminPassword"
+placeholder="Password">
+
+<button onclick="login()">
+
+LOGIN
+
+</button>
+
+</div>
+
+</div>
+
+<!-- DASHBOARD -->
+
+<div
+id="dashboard"
+style="display:none;">
+
+<!-- SIDEBAR -->
+
+<div class="sidebar">
+
+<h2>KONART</h2>
+
+<button onclick="showSection('dashboardSection')">
+
+🏠 Dashboard
+
+</button>
+
+<button onclick="showSection('gallerySection')">
+
+🖼 Gallery
+
+</button>
+
+<button onclick="showSection('productsSection')">
+
+🛒 Store
+
+</button>
+
+<button onclick="showSection('ordersSection')">
+
+📦 Orders
+
+</button>
+
+<button onclick="showSection('linksSection')">
+
+🔗 Links
+
+</button>
+
+<button onclick="showSection('settingsSection')">
+
+⚙ Settings
+
+</button>
+
+<button onclick="logout()">
+
+🚪 Logout
+
+</button>
+
+</div>
+
+<!-- CONTENT -->
+
+<div class="content">
+
+<!-- DASHBOARD -->
+
+<section id="dashboardSection">
+
+<h1>Dashboard</h1>
+
+<div class="cards">
+
+<div class="card">
+
+<h2 id="galleryCount">
+
+0 / 20
+
+</h2>
+
+<p>Gallery Images</p>
+
+</div>
+
+<div class="card">
+
+<h2 id="productsCount">
+
+0
+
+</h2>
+
+<p>Products</p>
+
+</div>
+
+<div class="card">
+
+<h2 id="ordersCount">
+
+0
+
+</h2>
+
+<p>Orders</p>
+
+</div>
+
+</div>
+
+</section>
+<!-- =========================
+GALLERY
+========================= -->
+
+<section id="gallerySection" style="display:none;">
+
+<h1>Gallery</h1>
+
+<div class="upload-box">
+
+<h3>Upload Images</h3>
+
+<input
+type="file"
+id="galleryUpload"
+accept="image/*"
+multiple>
+
+<button onclick="uploadGallery()">
+
+Upload Images
+
+</button>
+
+<p id="galleryLimit">
+
+Maximum: 20 Images
+
+</p>
+
+</div>
+
+<div
+id="galleryAdminGrid"
+class="gallery-admin-grid">
+
+</div>
+
+</section>
+
+<!-- =========================
+STORE
+========================= -->
+
+<section id="productsSection" style="display:none;">
+
+<h1>Store</h1>
+
+<div class="product-form">
+
+<input
+type="text"
+id="productName"
+placeholder="Product Name">
+
+<input
+type="text"
+id="productPrice"
+placeholder="Price">
+
+<textarea
+id="productDescription"
+placeholder="Description"></textarea>
+
+<input
+type="file"
+id="productImage"
+accept="image/*">
+
+<button onclick="addProduct()">
+
+Add Product
+
+</button>
+
+</div>
+
+<div class="search-box">
+
+<input
+type="text"
+id="searchProduct"
+placeholder="Search Products..."
+onkeyup="searchProducts()">
+
+</div>
+
+<div
+id="productsAdmin"
+class="products-admin">
+
+</div>
+
+</section>
+
+<!-- =========================
+ORDERS
+========================= -->
+
+<section id="ordersSection" style="display:none;">
+
+<h1>Orders</h1>
+
+<div class="orders-actions">
+
+<button onclick="refreshDashboard()">
+
+🔄 Refresh
+
+</button>
+
+<button onclick="exportOrders()">
+
+📄 Export
+
+</button>
+
+<button onclick="clearOrders()">
+
+🗑 Delete All
+
+</button>
+
+</div>
+
+<div
+id="ordersContainer">
+
+<p>No Orders Yet.</p>
+
+</div>
+
+</section>
+<!-- =========================
+LINKS
+========================= -->
+
+<section id="linksSection" style="display:none;">
+
+<h1>Social Links</h1>
+
+<input
+id="facebookInput"
+placeholder="Facebook Link">
+
+<input
+id="instagramInput"
+placeholder="Instagram Link">
+
+<input
+id="tiktokInput"
+placeholder="TikTok Link">
+
+<input
+id="whatsappInput"
+placeholder="WhatsApp Link">
+
+<input
+id="donationInput"
+placeholder="Donation Link">
+
+<button onclick="saveLinks()">
+
+Save Links
+
+</button>
+
+</section>
+
+<!-- =========================
+SETTINGS
+========================= -->
+
+<section id="settingsSection" style="display:none;">
+
+<h1>Website Settings</h1>
+
+<input
+type="text"
+id="websiteNameInput"
+placeholder="Website Name">
+
+<input
+type="text"
+id="heroTitleInput"
+placeholder="Hero Title">
+
+<textarea
+id="heroTextInput"
+placeholder="Hero Description"></textarea>
+
+<label>Website Logo</label>
+
+<input
+type="file"
+id="websiteLogo"
+accept="image/*">
+
+<label>Desktop Background</label>
+
+<input
+type="file"
+id="backgroundUpload"
+accept="image/*">
+
+<label>Background Music</label>
+
+<input
+type="file"
+id="musicUpload"
+accept="audio/*">
+
+<button onclick="saveSettings()">
+
+Save Settings
+
+</button>
+
+</section>
+
+</div>
+
+</div>
+
+<script type="module" src="admin.js"></script>
+
+</body>
+
+</html>
